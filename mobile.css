@@ -1,0 +1,247 @@
+@import url('https://fonts.googleapis.com/css2?family=Public+Sans:wght@100..900&display=swap');
+
+:root {
+    --hcolor: #2D314D;
+    --pcolor: #9597A5;
+    --mainbg: #F4F5F7;
+    --blogbg: white;
+    --footerbg: #2D314D;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    font-family: "Public Sans", sans-serif;
+    overflow-x: hidden;
+    user-select: none;
+}
+
+
+.cont {
+    width: 100%;
+    max-width: 375px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+header {
+    width: 100%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px;
+}
+
+#navbtn {
+    border: none;
+    background: none;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.line {
+    width: 24px;
+    height: 1px;
+    background: var(--hcolor);
+}
+
+.headerbg {
+    width: 100%;
+    height: 300px;
+    background-image: url(./assets/mainbgmobile.svg);
+    background-size: cover;
+    background-position: center;
+}
+
+section {
+    padding: 40px 24px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    align-items: center;
+}
+
+h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    color: var(--hcolor);
+    font-weight: 400;
+}
+
+p {
+    color: var(--pcolor);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.request {
+    width: 160px;
+    height: 44px;
+    background: linear-gradient(90deg, #33D35E 0%, #2AB6D9 100%);
+    border: none;
+    border-radius: 22px;
+    color: white;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+main {
+    background-color: var(--mainbg);
+    padding: 64px 24px;
+    width: 100%;
+    flex-grow: 1;
+}
+
+.txt {
+    text-align: center;
+    margin-bottom: 56px;
+}
+
+h2 {
+    font-size: 32px;
+    color: var(--hcolor);
+    margin-bottom: 16px;
+}
+
+.benefits,
+.blogs {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.category {
+    text-align: center;
+}
+
+.category img {
+    margin-bottom: 24px;
+}
+
+h3 {
+    font-size: 24px;
+    color: var(--hcolor);
+    margin-bottom: 16px;
+}
+
+h4 {
+    font-size: 32px;
+    color: var(--hcolor);
+    text-align: center;
+    margin: 64px 0 40px;
+}
+
+.blog {
+    background: var(--blogbg);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.blog img {
+    width: 100%;
+}
+
+.blogtxt {
+    padding: 24px;
+}
+
+.blogtxt p {
+    text-align: left;
+    font-size: 10px;
+}
+
+.blogtxt .descr {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+h5 {
+    font-size: 16px;
+    color: var(--hcolor);
+    margin: 12px 0;
+}
+
+.tabhide {
+    display: none;
+}
+
+
+footer {
+    background-color: var(--footerbg);
+    padding: 40px 24px;
+    width: 100%;
+}
+
+.footerbox {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+}
+
+.icons {
+    display: flex;
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.links ul {
+    list-style: none;
+    text-align: center;
+}
+
+.links li {
+    margin-bottom: 12px;
+}
+
+.links li:last-child {
+    margin-bottom: 0;
+}
+
+.links a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.lastdiv {
+    width: 224px;
+    height: auto;
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 24px;
+}
+
+.lastdiv p {
+    text-align: center;
+    width: 224px;
+}
+
+.category img:hover {
+    transform: scale(1.5);
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.blog img:hover {
+    transform: translateY(-10px);
+    transition: 0.3s;
+    cursor: pointer;
+}

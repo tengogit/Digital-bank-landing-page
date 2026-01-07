@@ -1,0 +1,60 @@
+@media (min-width: 768px) {
+
+    .cont {
+        max-width: 768px;
+    }
+
+
+    .headerbg {
+        height: 500px;
+        background-image: url(./assets/mainbgtab.svg);
+        background-position: center;
+    }
+
+    h1 {
+        font-size: 56px;
+    }
+
+    section p {
+        font-size: 18px;
+        max-width: 450px;
+    }
+
+
+    main {
+        padding: 80px 40px;
+    }
+
+    .txt {
+        text-align: left;
+        margin-left: 0;
+    }
+
+
+    .benefits {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+
+    .category {
+        text-align: left;
+    }
+
+    .blogs {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+    }
+
+    .mobhide {
+        display: none;
+    }
+
+    .tabhide {
+        display: block;
+    }
+
+
+
+}
