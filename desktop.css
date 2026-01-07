@@ -143,4 +143,11 @@
     .icons img:hover {
         transform: scale(1.2);
     }
+    .desktop-nav,.hidebtn{
+        display: block;
+    }
+    #navbtn{
+        display: none;
+    }
+    
 }

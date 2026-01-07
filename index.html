@@ -13,16 +13,37 @@
 <body>
     <div class="cont">
         <header>
+            <div  id="burger" class="burger-menu">
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">About</a></li>
+                    <li><a href="#">Contact</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                </ul>
+            </div>
             <div class="navbar">
+
                 <img src="./assets/Logo.svg" alt="Logo">
+                <nav class="desktop-nav ">
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Careers</a></li>
+                    </ul>
+                </nav>
+                <button class="request hidebtn"><span class="btnspan">Request Invite</span></button>
+
                 <button id="navbtn">
-                    <span class="line"></span>
-                    <span class="line"></span>
-                    <span class="line"></span>
+                    <span id="line1" class="line"></span>
+                    <span id="hideline" class="line"></span>
+                    <span id="line2" class="line"></span>
                 </button>
             </div>
             <div class="responsive">
-                <div class="headerbg"></div>
+                <div id="headerbg" class="headerbg"></div>
                 <section>
                     <h1>Next generation digital banking</h1>
                     <p>Take your financial life online. Your Digitalbank account will be a one-stop-shop for spending,
@@ -183,6 +204,7 @@
 
         </footer>
     </div>
+    <script src="main.js"></script>
 </body>
 
 </html>

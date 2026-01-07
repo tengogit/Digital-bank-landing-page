@@ -54,7 +54,11 @@
     .tabhide {
         display: block;
     }
+.burger-menu{
+    width: 607px;
+    height: 265px;
 
+}
 
 
 }

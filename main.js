@@ -1,0 +1,13 @@
+const hideline=document.getElementById('hideline')
+const btn = document.getElementById('navbtn')
+const line1=document.getElementById('line1')
+const line2=document.getElementById('line2')
+const headerbg=document.getElementById('headerbg')
+const burgermenu=document.getElementById('burger')
+btn.addEventListener('click',()=>{
+hideline.classList.toggle('hide')
+line1.classList.toggle('rotate1')
+line2.classList.toggle('rotate2')
+headerbg.classList.toggle('back')
+burgermenu.classList.toggle('show')
+})

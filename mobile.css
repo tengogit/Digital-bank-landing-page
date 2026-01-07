@@ -21,6 +21,8 @@ body {
     font-family: "Public Sans", sans-serif;
     overflow-x: hidden;
     user-select: none;
+    background-color: white;
+    transition: 0.3s;
 }
 
 
@@ -42,6 +44,7 @@ header {
     justify-content: space-between;
     align-items: center;
     padding: 24px;
+  
 }
 
 #navbtn {
@@ -57,6 +60,7 @@ header {
     width: 24px;
     height: 1px;
     background: var(--hcolor);
+    transition: transform 0.3s ease, opacity 0.3s ease;
 }
 
 .headerbg {
@@ -244,4 +248,79 @@ footer {
     transform: translateY(-10px);
     transition: 0.3s;
     cursor: pointer;
+}
+
+.desktop-nav {
+    display: none;
+}
+
+.desktop-nav ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    gap: 30px;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+}
+
+.desktop-nav a {
+    text-decoration: none;
+    color: #9597A5;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+
+.desktop-nav a:hover {
+    color: #2D314D;
+    border-bottom: 3px solid green;
+    padding: 5px;
+}
+.hide{
+    display: none;
+}
+.rotate1 {
+    transform: translateY(6px) rotate(45deg);
+}
+
+.rotate2 {
+    transform: translateY(6px) rotate(-45deg);
+}
+.hidebtn{
+    display: none;
+}
+.burger-menu{
+    width: 327px;
+    height: 265px;
+    background-color: white;
+    position:absolute;
+    top: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transform: translate(30px,80px);
+    
+    display: none;
+    
+}
+.back{
+    opacity: 0;
+}
+.burger-menu ul{
+    list-style-type: none;
+    display: grid;
+    gap: 16px;
+
+}
+.burger-menu a{
+    text-decoration: none;
+      color:var(--hcolor);
+    font-size: 18px;
+   
+
+}
+
+.show{
+    display: flex;
 }
