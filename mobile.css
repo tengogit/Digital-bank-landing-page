@@ -17,12 +17,13 @@
 body {
     display: flex;
     flex-direction: column;
-    min-height: 100vh;
+    min-height: 100dvh;
     font-family: "Public Sans", sans-serif;
     overflow-x: hidden;
     user-select: none;
     background-color: white;
     transition: 0.3s;
+    scroll-behavior: smooth;
 }
 
 
